@@ -11,4 +11,4 @@ The purpose of this manual is to help developers start working  on the project. 
 ### Main Structure Of The Project ###
 the project folder consist of several folders as follws:
 * **public** this folder the web server root folder which users can access all files on it I include style sheets, javascript and images to this directory on separate folders.
-* ** resources ** the *V* of mvc is included on this directory
+* **resources** the **V** of mvc is included on this directory
