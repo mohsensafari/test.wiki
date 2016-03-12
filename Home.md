@@ -1,6 +1,6 @@
 # Developer Manual #
 
-The purpose of this manual is to help developers start working  on the project. it is by no means complete nor comprehensive. concepts is set in four parts I explained in details as follows:
+The purpose of this manual is to help developers start working  on the project. it is by no means complete nor comprehensive. concepts is set in 2 parts, Technologies used and project structure  I explained in details as follows. I would also provide user profile module details and multiple code examples to clear the concept
 
 ### Technologies And Tools Used ###
 * [php](http://php.net) for the backend processing
@@ -26,4 +26,4 @@ the project folder consist of several folders as follows:
     * **Mailers:** this directory include Mailing facilities for sending emails.
     * **Providers:** providers are classes that has a register function that will execute on each request.
 
-
+### User profile Module  ###
