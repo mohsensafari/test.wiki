@@ -23,3 +23,4 @@ the project folder consist of several folders as follows:
                 'App\Repositories\User\DbUserRepository'
             );
     ```
+    * **Mailers**
