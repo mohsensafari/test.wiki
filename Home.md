@@ -15,4 +15,4 @@ the project folder consist of several folders as follws:
 * **database:** this folder contains the database migrations and seeders.
 * **config:** config file of database, mail, caching etch is included on this directory.
 * **app** this directories is the house of main backend processing and includes some sub directories:
-    * **Controllers:** 
+    * **Http:** it contains the controllers, middlewares, and route file. in laravel since version 5.1 the structure of the app folder has changed and now controllers and routes are placed in the **Http** folder. the main controller of the app is the ProfileController which contains the logic for fetching user profile information like educations, experiences, courses, skills etc. there is a specific controller for these parts also.
