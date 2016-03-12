@@ -23,4 +23,7 @@ the project folder consist of several folders as follows:
                 'App\Repositories\User\DbUserRepository'
             );
     ```
-    * **Mailers**
+    * **Mailers:** this directory include Mailing facilities for sending emails.
+    * **Providers:** providers are classes that has a register function that will execute on each request.
+
+
