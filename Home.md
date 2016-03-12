@@ -17,9 +17,9 @@ the project folder consist of several folders as follows:
 * **app** this directories is the house of main backend processing and includes some sub directories:
     * **Http:** it contains the controllers, middlewares, and route file. in laravel since version 5.1 the structure of the app folder has changed and now controllers and routes are placed in the **Http** folder. the main controller of the app is the ProfileController which contains the logic for fetching user profile information like educations, experiences, courses, skills etc. there is a specific controller for these parts also.
     * **Repositories:** for every model there is a repository folder on this directory and it's main purpose is to connect to database fetching or inserting data to it. repositories implement an interface class with more or less same name. in order to use repository on your controller you should bind it on RepositoryServiceProvider like this
-~~php
+```php
 $this->app->bind(
             'App\Repositories\User\UserRepositoryInterface',
             'App\Repositories\User\DbUserRepository'
         );
-~~php
+```
